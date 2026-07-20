@@ -1,4 +1,4 @@
-# 🚀 nexarq  
+#  nexarq  
 ### Engineering Modern Digital Experiences with AI, Data, and Quality
 
 ---
